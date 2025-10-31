@@ -1,0 +1,34 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    background-color: whitesmoke;
+    padding: 18px;
+    width: 100%;
+    color: black;
+}
+
+
+.sidebar {
+          padding-left: 0;
+          padding-right: 0;
+        }
+        .sidebar-card {
+          margin-bottom: 1rem;
+        }
+        .chart-placeholder {
+          background: linear-gradient(180deg, rgba(13,110,253,0.03), rgba(13,110,253,0.01));
+          border-radius: 8px;
+          padding: 8px;
+        }
+        @media (max-width: 767px) {
+          .sidebar {
+            display: none;
+          }
+        }
+        /* tiny niceties */
+        .card {
+          border-radius: 12px;
+        }
+        Button[block] {
+          display: block;
+        }
